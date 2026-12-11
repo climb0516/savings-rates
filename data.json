@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:10:10+08:00",
+ "updated": "2026-12-12T00:11:47+08:00",
  "deposit": {
   "date": "2025-05-20",
   "rates": {
@@ -831,6 +831,69 @@
  ],
  "news": [
   {
+   "title": "银行年末密集上新大额存单，最高可达1.95％，部分产品开售即“秒空”",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemMwTHlMMGlqczdUVU9WVG5wTW9Dc2NJeXRDUU53a0gxMm1XVjByaFFMM3lrY2kzZ0pOYXZQMnhuV3N6eWJmcjVsVEFNb3VPMTg0WFVmWXhVc2pOeDEyUDJCU0RsVURZTDNIOEZIS1U3SFVmc3JFZ1pyOVpWZXlqazVkQ3g4NmVX?oc=5",
+   "source": "Sohu",
+   "time": "2026-12-11T14:30:00+00:00",
+   "topic": "大额存单"
+  },
+  {
+   "title": "美联储加息释放鹰派信号！美元存款利率冲上4.3%，多家银行打响美元揽储战",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95Ui1IX19MVzl1S25ZTW9zS3RRRG91VHpjUHNNSnpXWXJ4THItTHdHd095Z3VaNmlnLUt3di1SRDIyRXY1dlJkRWNpaGdzOEpjQVZDeG5fekJ3d2hIcXRHY0V0dkptamVYYlRVdzZScDMyLVd1QTF3a3RB?oc=5",
+   "source": "中国基金报",
+   "time": "2026-12-11T11:43:00+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "部分银行下架智能通知存款，高息存款清理进入收尾阶段",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pcmc2Y2ZjSWJRYzgyY2NKYkpTQ05GLUZ0R3U0TXRHZTZYSmdJbWtodDRLSjFvNUNCSndoVVZlZXNuYkJSZnFsbU5keHY2X2U2cHE4Qno4amxKQWdROXVWWllB?oc=5",
+   "source": "证券之星",
+   "time": "2026-12-11T09:00:53+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "青岛储蓄国债销售额达26.86亿元 同比增长28.7%",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54T0F0UFRpQVJaSTRwcEFnVS13dXhLTmNLVElBMHp1cXNRYmtlckVxVTJvOEZ0aHpmdGI3MnhaUVZJVjE5cWIxUUJR?oc=5",
+   "source": "凤凰网青岛",
+   "time": "2026-12-11T07:44:10+00:00",
+   "topic": "国债"
+  },
+  {
+   "title": "“小切口”里见“大民生” 温州“国债下乡”把服务送到农家",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56XzZyVVdDOEU1ay1UZGVJZU04RlNCS2ZlS2RibUN0dkM1NW01UGFycUphakVJRHlULXlaSm1RRGZ5Yk9lakozQ2lHYXoxdld6WVVfamw3Nnh3WDJjTHRGSWFSWFpJX1ZwWGc?oc=5",
+   "source": "温州新闻网",
+   "time": "2026-12-11T06:57:33+00:00",
+   "topic": "国债"
+  },
+  {
+   "title": "撒福利抢资金！银行年末财富争夺战升级，长效经营才是胜负手",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZbzNoRlNJdHZuWEY2VHhpNU1rVzNmRDVtT0M0MEw0TUFhZ0VQSEwwUVdMbkhlNHY0OE9JT3BBQ1M5N1d2M2lLNUp3ekRmelhBa2EybW9KNVFfdDlZV3BmTFRHQWlST3BmZE4zSXNZSVpua00?oc=5",
+   "source": "中华网财经",
+   "time": "2026-12-11T05:41:30+00:00",
+   "topic": "国债"
+  },
+  {
+   "title": "年末存款利率调整延续 大额存单发行升温",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05NWJZcW5DaXFDU0tjRFpXaFl0NFZUc1QzXzR5b2I2blhKcXYxVE5BU2k0MXAwTF9hRFM5M2V6VGZMTEExRkJWV19rNTlJNnlZV0hubkoyWXNUNDZsVEpRcm5ZUG9nZw?oc=5",
+   "source": "红网",
+   "time": "2026-12-11T01:08:03+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "银行全力冲刺“开门红” ！存款、保险大热 银行理财遇冷｜经济周刊·理财",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakY0TGVDQ3lNSXBwcnI5eWVseVZGTHRLMFpjSFA2X2JHVWxGV21IOVVSUjFMTHB0TXBPRC1WbUI5NVRJVkNFamtYS04wOEJRLVRGa3duR2ItZTFrWVRNYURMWU1TQmlrT3ZTRVF0blRJQmhOLXpKcFJnSFRpdDBGdXc5elBXcXUxbkE?oc=5",
+   "source": "广州日报新花城",
+   "time": "2026-12-11T00:03:30+00:00",
+   "topic": "大额存单"
+  },
+  {
+   "title": "银行年末抢滩个人养老金缴存",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0VzZpWmNINXhrQU9lTVZBZEkzWkpCTlhLZFJ2a0FRdi1hN2Q4M2Vwc3FHc3owaUhlOGdmeUhBSUFISFlOUFliM2VuQ2F2SEw4dU13MXY4Tmx0NmVHVnQ3elNIaW0tSHRvS3RF?oc=5",
+   "source": "温州新闻网",
+   "time": "2026-12-10T22:41:15+00:00",
+   "topic": "国债"
+  },
+  {
    "title": "最高立减近500元！银行年末抢个人养老金缴存，养老基金业绩分化加剧_财经报道_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rVUtnQ3Y5LWdCV0pyRElTbHBMdXowalVvcWdNY3Vld01EejRkd3QxbFlMbGI4ZGVfb3NVdEc5MmVCeVRYWXl5bG1kYlJ5QzU3amo2dEktd2RYRnFJYml5aQ?oc=5",
    "source": "证券之星",
@@ -846,9 +909,23 @@
   },
   {
    "title": "香港银行业跟进加息，汇丰、中银香港、渣打上调最优惠利率",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWl5aGVTOFRwbF9oV3pGM09COXVReVRpUUFRTDRKRFpSOGwzX1VMdE9oYmk3elVRVWd0TVpQRllCNzRWdUhVamN5OWZnamRrZkw4dVI0cFpKQ0Q4TncwZ2xZY011X3o3T3IxRHB6S2ZlX2hsSV9ObVYtYXpCeEIxLWI2VUptdDByWlVxcA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CTTluMWRVbGt5MXEtSllSYjZtcUQ2TmQ5RXJiMVhRdmZKc1A0bHUyNEpIYjFFcUd1NFd3NWlNOUs2U2prZVZSZlhqVHVVc0Fxemh3TjBXdlVibS1BV1BaeElIMzA3T29KMzloSVdsSnBRRHdSQUFuZw?oc=5",
+   "source": "新浪财经",
+   "time": "2026-12-10T11:27:53+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "存款大局已定？明年1月起，银行存款利率，可能将出现三大新变动",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sYjRmYklIWEVPSDlCZE9HUU9aUE8yT1ozZ0RUV1RwYjRqVHREOEo3VmQyU1B0OEdxWUhpZnRuS2pBWnJSZ1V0N3lVZzlDZDFZS3VYYkVR?oc=5",
+   "source": "QQ News",
+   "time": "2026-12-10T10:42:18+00:00",
+   "topic": "大额存单"
+  },
+  {
+   "title": "26.8万亿元存贷差压顶 多家中小银行长期限报价向大行靠拢",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmtEZzRoZjY2WVQ5clBXMFZHNWk3N2Z5YlpqZ0hqTXdCc2Z3b3o2aFFMZC1EMzRMR0xrUEdHTThaWVlCV2E3ek15OVltYTZfaVJGY0c4bjFSblJ0Ui1KTDVtb3ppVWwzVFdzZUJ4dUVuYmJmb2tDcU1DNnU0RDd0ZFBRS1RScG4zMVQ5Z2tXY2xZYTVQ?oc=5",
    "source": "21财经",
-   "time": "2026-12-10T11:27:00+00:00",
+   "time": "2026-12-10T10:32:48+00:00",
    "topic": "存款"
   },
   {
@@ -859,6 +936,20 @@
    "topic": "国债"
   },
   {
+   "title": "年底存钱注意！多家银行降息，大额存单不再比拼高利息",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TczRDMVNWMF9oQklZUV9lVllWV1BHNXB3NmZ5b3o3dXNNZElYZm1xY3ZJRlBQbG1KVTRqZ3NBNC1wU3BhdGthMjIxM0I4TUJwNDRIN2dn?oc=5",
+   "source": "QQ News",
+   "time": "2026-12-10T07:08:40+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "六大行分红2200亿，三年存款利率只剩1.25%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91S1FfUGJXcUw2RDB3ZGtNQUZoT1BBdlBKcTNWUmplX0x4WjZPR3B1ZmJIaGpvY0dNazhMcm85c1hhNjBJeGZJSXN1dElIT20yZk13b1BB?oc=5",
+   "source": "QQ News",
+   "time": "2026-12-10T06:51:17+00:00",
+   "topic": "存款"
+  },
+  {
    "title": "财知道｜浮息存单：存款利率的“浮动开关”",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtMy1LYmlFZ1BGWnhzVEVyV0wzYk1MRHQtLWNBaXBpX1QxLWw2eGZmLVRLOGM3bTVmMHNwMGNfWVAwc0pZT3pwOWU2S0hZVHJMa1F0S0wzYk1PcVdYMUJYMERR?oc=5",
    "source": "证券之星",
@@ -866,10 +957,17 @@
    "topic": "大额存单"
   },
   {
-   "title": "汇丰银行上调港元最优惠利率至5.125厘为2023年以来首次_公司新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5RFlXS2Jac3hXRVNuZHNvZUhqWUo2T19CNV9GZG5rZWt3czItcUU0ejMxWmNZaHdINjRLRXY3QkdHU2JZbHNSVHhlclg5eHVPWDJVMFZ4VkE5THZqNGJwQQ?oc=5",
-   "source": "证券之星",
-   "time": "2026-12-10T05:03:00+00:00",
+   "title": "大额存单上新，3年期最高利率1.95%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51dEZQR1psTy1OUjBSZUpjUjlDWjNoY2VZNUNGb3paLU9QVmhsRDczaXA5TTk3bmFkX0QzelBLZGxiU0gzYTVKVHBuUXRZa1ZjRS04VENn?oc=5",
+   "source": "QQ News",
+   "time": "2026-12-10T05:36:06+00:00",
+   "topic": "大额存单"
+  },
+  {
+   "title": "汇丰银行上调港元最优惠利率至5.125厘 为2023年以来首次",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRGJuUjJNd1dNNkVGQ1FkS3ZPUmxIQ0Jhd1JQc0dBLTViMF96Y2JMaGZKUEc5YmpVUF96QXNVQ0JCOGk0NW9BOWgwb1VtbzBFaDFqWUNYaGtiekZ3clVNeFhR?oc=5",
+   "source": "观点网",
+   "time": "2026-12-10T05:03:32+00:00",
    "topic": "存款"
   },
   {
@@ -887,13 +985,6 @@
    "topic": "存款"
   },
   {
-   "title": "年末揽储旺季 中小银行为何密集降息？",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WcWYzcjBBSFBFdGJVcnlkVmIxa3o5dTVodmZaRTBndEUzZFN4bmRPdlJIMTlRWXRaaGZJSTREQ3RNekR5UVNMTmQwaGJRMVFHanNhVmprVGFVWjhpZ0JCUEw2MERZVFJEeUJwZzBKbDg?oc=5",
-   "source": "金融投资报",
-   "time": "2026-12-09T15:31:02+00:00",
-   "topic": "存款"
-  },
-  {
    "title": "夜读 | 在增配黄金！“债王”冈拉克最新长谈：市场已消化加息25个基点的预期，明年通胀或降至2.1%，但长期利率仍将高企",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aTXZyTW9DNXBJbV9ITUlmNEY1MU53MVpMeTFIN2dJVEJYeldESklWbi1CVy14cjNnVzZTajBjUVVxN29HbnJjd1RBMzg3LVg0YWJMYlE2eERONTVGUkY1Q0tR?oc=5",
    "source": "华盛通",
@@ -901,18 +992,32 @@
    "topic": "国债"
   },
   {
-   "title": "高息揽储难再现，中小银行年末扎堆下调存款利率",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12ZnBnWE1PZEpJb1dyWkt3RnN2WE1VdlFVZDZOaWtTTGtoMzNOSHFMZU1PT1d1NGRMaG0yQ3lSeDF5N0lkUnhYUlF0d0lkOVp4OFdLbjZZS25IanR5WkpJaURpSQ?oc=5",
-   "source": "国际金融报",
-   "time": "2026-12-09T14:16:00+00:00",
+   "title": "高息揽储难再现，中小银行年末扎堆下调存款利率_银行新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHZHbGVRR2tQX0Y1RnhnYWR6SDM3eW9na2Q2a0FMY2FfLXB4bDZCRDB2ekVlbUJBZC1Ja2ZObGN1d09WV3I0MVp3VUREYUwyaWE3WlVidGlCUzBlYmd4Zg?oc=5",
+   "source": "证券之星",
+   "time": "2026-12-09T14:09:40+00:00",
    "topic": "存款"
   },
   {
    "title": "中小银行年末存款定价分化背后，存贷差达26.8万亿元",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMU1FMHRTZjB3WUdsLVhYUjRnQ2FUSW9ydU1wRmpxTlFLQ2dObFRoTnY5dEVZOER3WWYyNEZCcGJkYndDVjNzanZVNWw2RnRSWFdGOF9neF82Ymd4SXl6MFQ5dldrWFpnMS13SExSVkdRa196Q054M0JqbHlELTJrZTYtdEphV1Nw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tRGNJYnhLYTJmMVQtUTRfTnBtQW1vTW1USnpMdFJjeXVrR3lFNVFmanVKWVA2TmFSNzU2bGJxOVlXRWxUVEhDYkl3bENXTGZBeFE?oc=5",
    "source": "Sohu",
    "time": "2026-12-09T13:53:36+00:00",
    "topic": "存款"
+  },
+  {
+   "title": "中长期大额存单加速返场，银行负债思路变了",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzYTVKcDZONTFqb1Y4V3NBZDhHbkhiYk1BNW5kNEFnYVprTUplaTFmS2QzZVBVc3MwTHltbC0xZXVPVDRmTkx4eHFGM0Y5M0tEUXpGX0JwUC1pZ1p5dml6SEpWMTNaU1JKOXNTUzFMZ1FlS2haQzJtamN0RklzTlk?oc=5",
+   "source": "新浪财经",
+   "time": "2026-12-09T13:10:00+00:00",
+   "topic": "大额存单"
+  },
+  {
+   "title": "大额存单新规门槛降到 10 万，别幻想高息，看懂真实收益再下手",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wMHl4WDVKRjhyQlF4N25vdHZFdm9acGZXVzdvQUw2VnQ2TmlubXJGS3ExZGJHUi1xalJvVVJsQm1Hckd2dkx3bDdJZ001SGlfMVdTVVdR?oc=5",
+   "source": "腾讯新闻",
+   "time": "2026-12-09T13:04:34+00:00",
+   "topic": "大额存单"
   },
   {
    "title": "大额存单又上新，20万元同样存三年，和定存差多少钱？",
@@ -922,18 +1027,11 @@
    "topic": "大额存单"
   },
   {
-   "title": "调整！事关个人存款",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHljUndZY19yRnpJTTk3M1hRYjJDd2ZUUmZZYktBOW1lYnBrUUZPQUo0Z1F3S3k2RENxc2VLTnFCay04aWUyTzU3b1VPYU1RZ2pHN0FRMkJzTFBFalhFek9TVFNhUWR0VG9LYm95cmxucHFhX2Z3c1V2ZVBrN0dWd0Jod0E?oc=5",
-   "source": "新浪财经",
-   "time": "2026-12-09T10:32:58+00:00",
-   "topic": "大额存单"
-  },
-  {
-   "title": "26.8万亿元存贷差压顶 多家中小银行长期限报价向大行靠拢",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTl93ZDNUODhHSjh3RmFGcVJjRjJIMjBkYnB0dDFQZ1c2Mm03Zi1uUDZBVVlRVExfLW1jdktfZ2Mya0htU2JfNkRUcmMzc2pJQ2hOVDd0TmFfUWlBWnhkdDY4THFuNEpKZ1RRa0hFcnB0d01id0M1eDVzY29IQmdIUjc2QzNoUks0Z21ERWhsdw?oc=5",
-   "source": "21财经",
-   "time": "2026-12-09T06:57:52+00:00",
-   "topic": "存款"
+   "title": "大额存单被抢空，中小银行3年期报到1.95%，钱该往哪放？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05eG96ekR1MldZMkNsNkRQWmxvZ3B6M21UYXg4WHlOWHFJRm9vbk1wVmN2TVdwVlpKMXR1MWZ2OW5xMkI2QlFpRnZOaktpcjZaMVljZjZR?oc=5",
+   "source": "腾讯新闻",
+   "time": "2026-12-09T09:57:40+00:00",
+   "topic": "国债"
   },
   {
    "title": "中小银行年末存款利率分化调整，部分五年期报价已低于大行",
@@ -943,13 +1041,6 @@
    "topic": "存款"
   },
   {
-   "title": "年底存钱别盲目！银行存款最新利息，12月8日各大银行存款利率出炉，活期、定期利息一次看清",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81Z3gzc3RQVUp2TEQtWTVXbWRrMlowODhob1J3emNGRVpyNHc2R3ItblhzME5UYWptLThEVDFQdWhERW1QSHhSdFF1TV80WF9fRnFIUHdB?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-09T05:54:29+00:00",
-   "topic": "大额存单"
-  },
-  {
    "title": "想薅个人养老金羊毛？这个办法不可取|大晓姐投资日记",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSW9RV3V6OHNUb09ndEk0ME43Wm1HV3BwVXBFZnJXUEZ0TG9oVzlQSk5SbTEzMXctWWcwdXNjckVuRUxuRzZDeFFweThBcFNyR3VRS0FydXN4ZldESElsOTZTQ1BzbV9VRGRjazJxUldORHVmOEtrQmRBU0xkVW9Bb0Zic19OVk1XVkE?oc=5",
    "source": "广州日报新花城",
@@ -957,17 +1048,10 @@
    "topic": "国债"
   },
   {
-   "title": "上海多家银行大额存单开售即秒空 市场持续升温",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oTGFQZWR0bnFFSXNTSE5EREd4djNPVGltaWFUSmJxc3dRc2hlYVE2TUpDUFhyVVJpc3A5VGhqNUlsc0dhRGNaMl9uQXlTMm5leHpmUHo4TVg0Z0JzTHVBNWhUTE4tUlB1Wm5ySXV1QnY?oc=5",
-   "source": "中华网",
-   "time": "2026-12-09T03:40:29+00:00",
-   "topic": "大额存单"
-  },
-  {
-   "title": "存款利息越来越少？天风证券：明年大行3年期上限或再降一档",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50ZTdsd0gzbmQ1cmVDTExxampHU0hqYUFfSVhEWkhuZlVkejVNdkxmZHZfNGNkUlRERGlJeGx4MFdlTVRZdVQ2YnVKSHJZemhmTkVVb3Fn?oc=5",
-   "source": "news.qq.com",
-   "time": "2026-12-09T01:57:21+00:00",
+   "title": "10万元就能“入场”，大额存单不再“冒尖”",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mdEwtSWc4d1VvbWxiSnBPZGJhOVN5LUVQNEU0RzdnRkl4ZE02SEtTU0JnbjBQYTFsTi1BUTh5cU1heHFoOHFUYlpENGpFOFVPQ3JPWlh0TFhHYlhFa0E4X2NCbUFjUXBXM3BBVTVEUnM4am1ZSmthTkszMA?oc=5",
+   "source": "青岛新闻网",
+   "time": "2026-12-09T02:37:22+00:00",
    "topic": "大额存单"
   },
   {
@@ -976,13 +1060,6 @@
    "source": "海报新闻",
    "time": "2026-12-09T01:12:00+00:00",
    "topic": "存款"
-  },
-  {
-   "title": "年底存定期别着急下手，不同银行利息差不少，避开这几类坑",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHNWdjOEM1RmZ4RzFoNi1Gelg1aEpmZHVWcU5nM2l5MzRGaW8xOGNFRXdvOTNva3NOQTdvRnZxSlV0RjdFUTlQNE03d3FQbTFOMU9vTjNR?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-09T00:45:00+00:00",
-   "topic": "大额存单"
   },
   {
    "title": "开售即秒空！上海多家银行大额存单被“抢光”，最高收益率逼近2%",
@@ -1006,18 +1083,11 @@
    "topic": "存款"
   },
   {
-   "title": "中长期大额存单加速返场，银行负债思路变了",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TeU5zcXo3OExnYk84LVdSWnRiRzNVVGd4c2NqY1VtRXR1MDVGRHJXRjhJMGJZblV1VFFUTmpaZlhkdjJlRzJINXNXRjVyUQ?oc=5",
-   "source": "36Kr",
-   "time": "2026-12-08T23:55:00+00:00",
-   "topic": "大额存单"
-  },
-  {
-   "title": "50万亿存款到期，银行发大额存单“挑钱”，低利率时代什么最贵？",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vVDRGdGJFbTNjSnVlNmtySXBNVktaX2h3NWtmQ21oMjlQRXpTUjlxTzRDcWU5TTV5YWhyaWEtdzhRQ2JoT21zSTRLaUYxMHVQbDVjTWNn?oc=5",
-   "source": "QQ News",
-   "time": "2026-12-08T17:05:32+00:00",
-   "topic": "存款"
+   "title": "想买美国I Bond可以再等等：11月固定利率或升至20多年高位",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMlNjV3pDZVBDbTdtV2tCZ3pGb0llaUU3NmhrbUp1YTNseWozSWEycGViTmFxVlJYVzZybDNkenpWM1lCZEpKNWwwTWNIREc3VmZzbVVlOUpvYWhQX3BEWXpCcGpkNW5UYWlmaXFuazVVVGpsSDdsU3VhY3plcjdWd2R6Z0ZIRHhF?oc=5",
+   "source": "华人头条",
+   "time": "2026-12-08T22:53:45+00:00",
+   "topic": "国债"
   },
   {
    "title": "年末“揽储大战”不打了？银行扎堆下调存款利率，最高降幅达20个基点",
@@ -1028,9 +1098,9 @@
   },
   {
    "title": "这个年末，银行为何没打“揽储大战”？",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMzBscXh4YVZwaURvdmF5ay16YjVwOGt0RHB1UWVUdnZkRlhDeUNfbUpHUzc1MVB3alBIVXQ1WTRQY0lpWGEtWFRoRkhROXN3elo4NHlNQl9ZZmcwMDhPUFdoU0JMTFhmaGtmR0wxN1dxZkR5UVBJbGY4QlpVVlQ5Qk1PU0RjajE4Z2d5UA?oc=5",
-   "source": "Sohu",
-   "time": "2026-12-08T13:40:17+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43MThaTnRmZ0ZYRGV2d1h5OUYtcTRpWm52Sk5Dc3M0SURQSUhiZTVjVGFCNERpSjVlZWtzcmZkM09TQWcxbzZTd3dQM0dpUkV6dDBVSFlXM0JJOUZXNUwyZ3VB?oc=5",
+   "source": "千龙网",
+   "time": "2026-12-08T13:24:00+00:00",
    "topic": "存款"
   },
   {
@@ -1038,76 +1108,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETERmRzVuMkVfWlJ0TFpkRVBDUHhKcThOYUsxd0VGeGFneGVZOVZ2Mm5oOGRMS1lEdEVQemVFWTVDallJSnZhMkh3NFktSkFJNjVPVVBR?oc=5",
    "source": "腾讯新闻",
    "time": "2026-12-08T12:28:30+00:00",
-   "topic": "国债"
-  },
-  {
-   "title": "33家银行利率大盘点！大额存单明年10万起存，20万存3年收益可差2400元_商业资讯",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZFJmYWFrTjBYclJPVjZkZjZ0ZlNENkhXMkRzUlRmMVVQUUFnQUlZVzJIUXhkRGNhc2tyTXdqZFM4bWxQVEE3a0hYcXlrcXJQMUZnWm8wRmxTRFFwaWVOXw?oc=5",
-   "source": "证券之星",
-   "time": "2026-12-08T11:38:39+00:00",
-   "topic": "存款"
-  },
-  {
-   "title": "跑银行才发现！普通存款利率往下调，为啥大额存单反而多了？",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ua0ZsVmpoUnlKeWJrcXNEeEpfQ0dzSGdHRjVYMVpINnZ0eVNKSlhRYUREc2R0eGhnbWU0NFJrUlRWUDE2WUF2Xzh3N2lUcTB3NVpVU3ZB?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-08T10:05:29+00:00",
-   "topic": "存款"
-  },
-  {
-   "title": "大陸多家中小銀行降息 長短期存款利率現倒掛",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wX3lReVVIWjBEOTZ0NU83VjFPOUhPcEZ2MktJdHlsUzdYTjJWR2x0eHNpN1B1S1BhY2RiM05DOU4xQ1E3RDM4OExES1NXcWRRSmVkM1pKblJVb0xEanVoM9IBZkFVX3lxTE5QeGdWLWVlSV93Z3FnNExfQS1hMnUwd05zR1l5ZDJZenlIbXozRmw5QURqQU5UUm5rdUwzTmFQMUpEZW1jTnFPOU8wSm1Wdkw4ZjA0YTh1UEZzSHRjdmE2V3ZqRmstdw?oc=5",
-   "source": "大紀元",
-   "time": "2026-12-08T09:45:00+00:00",
-   "topic": "存款"
-  },
-  {
-   "title": "存款要变天？存款利率遭多家银行下调，同时加速上架大额存单，啥信号？",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HLVMyeGlFamx1NV9zX2pYU1JTY1ZJYnF5X0tyVUFOTnY0aFJybFhuQnc1VVlHMVZyeVppdGk2Tlp2M1pnemNiOTdsaXlGc3FMYm1DUzFn?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-08T09:44:38+00:00",
-   "topic": "国债"
-  },
-  {
-   "title": "银行年末密集上新！大额存单最高1.95%，钱该怎么存才划算",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TYldYMXRpQ0k0a0RhTVhDWTM5QWhFWUlNUDFXcndEYWxhWXhIaG9yVEU5WGlPZWxiX1p4VTNuYm9qelZtSVA4ZUhDVDYta0ZTSVI3RHZR?oc=5",
-   "source": "news.qq.com",
-   "time": "2026-12-08T09:06:14+00:00",
-   "topic": "大额存单"
-  },
-  {
-   "title": "多家银行年末逆势下调存款利率，10万元三年最多缩水600元利息",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakdCNVpkb0tIbFpOa2RNWm9Rb2VqZWdDVTdWMUpRZ195dGtUMVpMU3o2MnBNTE5CX1R1LVFjNmNSallvelRwZzc5Q29lRWlieG1OdDdwQ1lpbXpQTVJZTlR5QnNpTkVGWjBvcFpoSy1XOF82M2JJamd3clVLQ3JmdmN0dzU3ZEpEVHlURA?oc=5",
-   "source": "Sohu",
-   "time": "2026-12-08T08:27:00+00:00",
-   "topic": "存款"
-  },
-  {
-   "title": "存款大局已定？2027年春节后，银行存款利率或迎来4大转变",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfb1Fvb0h6RHN2bmN0NkdEYzB5eDJ2b1NFWUU4TXpYS1hJcnhlcDZjWmt0ZjN0aERlMkMyWDNWTk1Mb1AydWFnaFEwOEw3b19JMmlBRF93?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-08T08:10:36+00:00",
-   "topic": "国债"
-  },
-  {
-   "title": "存款利率又降了！多家中小银行密集出手，最高下调30个基点",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzNnd1MWdLWktQWkduaVEtdG8zUXZtbUJqYWhYU3h0QVZSNTVIS2pfTngxdTQ5aWoyQ1gzS3BXQ3hBb0FMT2xSOWtRSGMzMlMzcUJlVUl1Y2dXaVJSaVc0ZWNMblRmNGpFbDhVS3hfMk9Sdw?oc=5",
-   "source": "新浪财经",
-   "time": "2026-12-08T08:00:00+00:00",
-   "topic": "存款"
-  },
-  {
-   "title": "中小银行疯狂抢存款，利率战打得天翻地覆，新规下钱该往哪放",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZjVWbElGckRyNmsyaWh6cnpGVzRET3dVTGNPT0taZDNyX0N1SE5MNnAwWXRobFdiRENmSjZla20xeGZHMllPeVVoVUZDekNiNWdRajdn?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-08T03:13:46+00:00",
-   "topic": "大额存单"
-  },
-  {
-   "title": "居民储蓄明显回落！很多人不再全存银行！背后原因你知道吗？",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xSE1VVnRjV1RVWXIxY2p4X3UzbzhmOURHNFhSU2lWZXJlNms2MUluRkVBOTN6NkoyZkJ5V254U1hYZXEwU2RNMGFwTTY5V3RNZDE3TFNR?oc=5",
-   "source": "腾讯新闻",
-   "time": "2026-12-08T03:12:10+00:00",
    "topic": "国债"
   }
  ],
@@ -1167,29 +1167,29 @@
   {
    "name": "中国银行 利率表",
    "ok": true,
-   "updated": "2026-12-10T23:10:10+08:00",
+   "updated": "2026-12-12T00:11:47+08:00",
    "count": 20
   },
   {
    "name": "农业银行 利率表",
    "ok": true,
-   "updated": "2026-12-10T23:10:10+08:00"
+   "updated": "2026-12-12T00:11:47+08:00"
   },
   {
    "name": "中国银行 国债/大额存单公告",
    "ok": true,
-   "updated": "2026-12-10T23:10:10+08:00",
+   "updated": "2026-12-12T00:11:47+08:00",
    "count": 22
   },
   {
    "name": "外汇交易中心 LPR",
    "ok": true,
-   "updated": "2026-12-10T23:10:10+08:00"
+   "updated": "2026-12-12T00:11:47+08:00"
   },
   {
    "name": "Google News",
    "ok": true,
-   "updated": "2026-12-10T23:10:10+08:00"
+   "updated": "2026-12-12T00:11:47+08:00"
   }
  ]
 }
