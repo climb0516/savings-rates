@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:21:49+08:00",
+ "updated": "2026-12-26T15:03:37+08:00",
  "deposit": {
   "date": "2025-05-20",
   "rates": {
@@ -836,11 +836,18 @@
  ],
  "news": [
   {
-   "title": "个人养老金全面实施满两年上千只产品怎么选？",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OTjd2dDlLcGZsTThYb0hZcmpkc1ViY3U5ZWxIbDl5RVVHQnRxV0Q4SmxpR2dmaUc3REpCRVpWQk5CellZdFBXLXoxWHZvbGF1VVhPRTdTd1JIYU1IUjhuenkwblNjTTcwX2V0S2tuYUdVQQ?oc=5",
-   "source": "新浪网",
-   "time": "2026-12-25T02:15:00+00:00",
+   "title": "民生银行深圳分行走进深圳海吉星开展“国债下乡”主题宣传",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT2s0VzRfLXpWQVlXN2NiQTMyUG15czZjaWNqTnBaN3Y0RnRkYmE0cm1DUTNXWFlxdzBNMGZGMks4MWZtV3VzeHNPdUtHZVhYeVdrd0wwQ2VfX0tzZllnbjJXS0t3cmNEVDd0UHg3Q2ZkYXhRSk9fd0lUdnlWd0J5UTBpWjdlS0IydjNKag?oc=5",
+   "source": "搜狐网",
+   "time": "2026-12-25T07:00:03+00:00",
    "topic": "国债"
+  },
+  {
+   "title": "年末理财开启“纯过日子”模式 稳健第一 储户偏爱大额存单",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdWU5MUVta0l6ZDNMeVozZi1Ed0dOYnhqQi1ya0RPQW5sWWp5M21talVsVjUyNU1nVndzeHNoTHltdzFJZmdQREU5SEpJanVsN2tONE9EaDJZNWZSMGk5bWhHT2pjZw?oc=5",
+   "source": "温州新闻网",
+   "time": "2026-12-25T01:26:43+00:00",
+   "topic": "大额存单"
   },
   {
    "title": "美元存款利率破4% ，换汇吃高息可行否？高息背后藏亏损风险！|经济周刊·理财",
@@ -927,20 +934,6 @@
    "topic": "国债"
   },
   {
-   "title": "中国债券收益率下跌，日本危机阴影加深",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbDQ2Y2lhOHdRYXBCc0NfcEVTSGYzM3ZuWVVLaksxSTd3emd4bmRlVnNLajlhVXM5TXI5TldlZVZJMklENUllblplUTIwaFVtZEFQSi1CczNjM2RSZnJKSW9aVjZXVGVyLXlWU2xneHVCY2ZwYXA3N3N4U1U3Qm14Y3NWRk1WQ3FtdmI5dmpaWHNQLVlZVE0tMVYtV1poWjJnalZOeE9rX1A1SHVOaTJNT1ZlSVppUUhmNW1mNHZlU0VNc1NPTmE2dWZ3Z0ZzMFZhZFhrOXlLZnQ2Rk9oOEM2blh4ZFotcFlUOXJHMXVpNXNDdEtPMkg3b2FVOW5QQzRleWJQTlJlemNaWFI2VVlLWTB5Tk0zWmtYS2hWM3lhYVRNcFU?oc=5",
-   "source": "IDNFinancials",
-   "time": "2026-12-22T09:40:00+00:00",
-   "topic": "国债"
-  },
-  {
-   "title": "石烁：银行大额存单发行为何走高？",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83TXUtYUZZcWctblVIWUlSS3VER0dmeC1wSm10U2NkSXdPcFN2ZnRQZzNTdUNCNm5WMk0xNW9na2ItdGdqUnljS0tHZHQtaTN2VENaRzdEMW9ud1dZOVhlY3dEeGg?oc=5",
-   "source": "复旦发展研究院",
-   "time": "2026-12-22T07:46:24+00:00",
-   "topic": "大额存单"
-  },
-  {
    "title": "中国国债收益率跌至1.5%创历史新低……会重蹈日本“失去的30年”覆辙吗？",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YMERvQk5udm5KN3FkZEdlR0dhb1JEeUxoVDdmZ2hTRV9zdW10eENNV0N1MWFna1FncGp6UGJhWWZEZjMtdlU1RVVyRGJ1cHlzb3gyRVI4aFZxUUhrVTNmNmR5QnhXUQ?oc=5",
    "source": "아시아경제",
@@ -962,10 +955,10 @@
    "topic": "国债"
   },
   {
-   "title": "五年期大额存单利率逆势上行 11月环比上涨0.56BP",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QSkdEN1RkYWM3MHl1T3UwWksyd1R2Rk1OUlF5YU5MaVhKYTFEWUtMcEkwQkpoMWQtSXcxaWZDaF9ZUXRvbXg5cTVvUHg?oc=5",
-   "source": "凤凰网",
-   "time": "2026-12-21T08:51:26+00:00",
+   "title": "五年期大额存单利率逆势上行11月环比上涨0.56BP_公司新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPZlpsM2taNmpnSXVDX2RzZEhTZlJDYnNLRVp3V0tnTGxwTU1hYzBQWkhlZEkzcmNNeTdEZ0owYTNtei1LWXRiS0hkTnJsZm1jeVpndmRENExSVlN3YVctdg?oc=5",
+   "source": "证券之星",
+   "time": "2026-12-21T08:51:00+00:00",
    "topic": "大额存单"
   },
   {
@@ -1018,13 +1011,6 @@
    "topic": "国债"
   },
   {
-   "title": "新浪网·",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdFJrTWRSX2lXSU8wdVJtMWNlSmZHeDNoUkxPNFZwY0xCRU5TZEZsSVE5Y2ZUdjhLb0dNQzlaV0ZHSFVya0hwZ3NucWthRXB5d1U5OVBRR1NJeENFcFF3SlN3cw?oc=5",
-   "source": "新浪网",
-   "time": "2026-12-18T07:35:00+00:00",
-   "topic": "存款"
-  },
-  {
    "title": "37只募集折戟、442款提前终止，银行理财四季度掀起“瘦身潮”",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TNElvZENvSlZIdVNkMDNlMklvMnlBUEFzcTExQ3gtNHhjVE1zLURvVFdvSDZwOVMzTV84SGd0Y1dzUkpEdnoxMEgteGVXMFo0cEtHMEFn?oc=5",
    "source": "QQ News",
@@ -1074,13 +1060,6 @@
    "topic": "国债"
   },
   {
-   "title": "年末稳健资金看这里！多家银行密集上新大额存单，最高利率1.95%",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04dTV1bGRtWDk5djBfa1JvYTFtcUY0TllnRHQxVEpCMl8zWm1uREZRSnNJcEpjUFZmSEU3MW5jUUpOdTd0Ujk1UEE3Zm1Va3dUNXFRVng0T0x0azVvcXU1ZVh3ZFJnWXlIM1U3RWtKeFg3dlN3X3c?oc=5",
-   "source": "新浪财经",
-   "time": "2026-12-15T13:57:07+00:00",
-   "topic": "大额存单"
-  },
-  {
    "title": "个人养老金全面实施两周年 养老“钱袋子”多了哪些新实惠？",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0p6NFVvY09LeEtxS2FqVkNUdHRHT044ZkxQZ1RTd2o5M3FuR3hCMEMteHBCMjJYNlB4UGhTRDVsVUxseVB4SGN2MjMxSEN5a2tFb0c0X09FdXF5c1JENUg2ZmVCQ1pQSUd2OG13QTlpN0VUTmNFZ1l1RTQ4UVR3N2xDcFo1aC1vQV9MLQ?oc=5",
    "source": "21财经",
@@ -1114,6 +1093,27 @@
    "source": "21财经",
    "time": "2026-12-14T08:00:00+00:00",
    "topic": "存款"
+  },
+  {
+   "title": "5年期银行定期存款利率再跌！大额存单利率却逆势上涨",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vWWdCOUdyYl9VWVRNazBidXlWS1RROE0wVGE4YlVtZFhpWlB0TjBrdUZDcl96NFZqV09MR1drTGRzcTJ0UGdwWlFEMFJXS2w3ZnVvQW9wUllrQQ?oc=5",
+   "source": "上观",
+   "time": "2026-12-14T08:00:00+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "10万元就能买大额存单：降息时代，普通人多了一张储蓄门票",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SU2lSeGZmTk50aFgzZHpWZE8xekdIbVN6ZWRGa19iYy1iWkhiNzFya3hNTEJjVGtfQWZFTElMd3dJN25Qc0RROTZCZGYyM19SYTBESVNlQnZPZGZzMVlJaQ?oc=5",
+   "source": "ThePaper.cn",
+   "time": "2026-12-14T08:00:00+00:00",
+   "topic": "大额存单"
+  },
+  {
+   "title": "3年期、5年期银行定期存款利率降了",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JYWZLQk5LQkZsMWR6bHlJSU1uQ1g3UXVhNnpCS0RWeUN2cXJOUEtYbE1melVoRWtLYnBwMUxFLUFpV2xyMjVxNVFqNkRXREJ3aXNGT3VINS0?oc=5",
+   "source": "经济观察网",
+   "time": "2026-12-14T08:00:00+00:00",
+   "topic": "大额存单"
   }
  ],
  "others": {
@@ -1172,29 +1172,29 @@
   {
    "name": "中国银行 利率表",
    "ok": true,
-   "updated": "2026-12-26T00:21:49+08:00",
+   "updated": "2026-12-26T15:03:37+08:00",
    "count": 20
   },
   {
    "name": "农业银行 利率表",
    "ok": true,
-   "updated": "2026-12-26T00:21:49+08:00"
+   "updated": "2026-12-26T15:03:37+08:00"
   },
   {
    "name": "中国银行 国债/大额存单公告",
    "ok": true,
-   "updated": "2026-12-26T00:21:49+08:00",
+   "updated": "2026-12-26T15:03:37+08:00",
    "count": 22
   },
   {
    "name": "外汇交易中心 LPR",
    "ok": true,
-   "updated": "2026-12-26T00:21:49+08:00"
+   "updated": "2026-12-26T15:03:37+08:00"
   },
   {
    "name": "Google News",
    "ok": true,
-   "updated": "2026-12-26T00:21:49+08:00"
+   "updated": "2026-12-26T15:03:37+08:00"
   }
  ]
 }
