@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:57:35+08:00",
+ "updated": "2027-01-02T01:12:15+08:00",
  "deposit": {
   "date": "2025-05-20",
   "rates": {
@@ -913,13 +913,6 @@
    "topic": "国债"
   },
   {
-   "title": "交通银行海南省分行：多元场景普及国债知识，推动国债惠民服务走深走实",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrR2Zoa2J3Z1hGNTZuR0RHcHRzNjEyelZrb2tlNXdreHFESl8yTXJHY3ZEUEtzLXNJV0tvcVNJTlZUaURHb01tdjBYQzNuRDdzUS01SE9haXJ3NHM4REs2SFVOT0tDZw?oc=5",
-   "source": "海南在线",
-   "time": "2026-12-30T10:35:00+00:00",
-   "topic": "国债"
-  },
-  {
    "title": "2027—2029年国债承销团成员名单公布，河南2家银行在列",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43Ym9IZVZhSEcwZkxTU2NWMEQ2eTZ5YnBnMkZ1V1VuZmZETFdlXzR6eWpoWkRXbWNya0twc0FnSkkxRUNId3dBOHNGSGYwTE9Wb1R0QmxfWQ?oc=5",
    "source": "大河财立方",
@@ -976,6 +969,13 @@
    "topic": "存款"
   },
   {
+   "title": "大额存单为何升温",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sRWZna0I5dVBadzQ4U05pbVNoMTRPSHdSTHdvSXZtT1FGX2VESnp5c2c0Z2tOZ3JBZnQ2aHVEZEpjejhHcU1mbWxJR2w?oc=5",
+   "source": "凤凰网",
+   "time": "2026-12-30T00:44:16+00:00",
+   "topic": "大额存单"
+  },
+  {
    "title": "年末大额存单为何升温 门槛下调引关注",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xWm0xUTlJZG1KdmxKc25CU3dneUhraUhBTEFnZ2lNSm9tREM5QVB2Y1lOaGhDSUJUNzcwclNabnBDRnRNb3BrRk9NZlBwU0tLdmEyUHgwdXNhLWdDNkhUZ1ZWVGc3N0tBMHFaSVYxU20?oc=5",
    "source": "中华网",
@@ -998,8 +998,8 @@
   },
   {
    "title": "美CFTC主席对法院叫停个股永续期货批准表示失望，拟提起上诉",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oV0JaN1pEdjBvRWlOMHllQlpqQktmQVlzOEs0SENJSEJyUEpINjgxWWgwMXpHRmtld0VscV9tdlRKbjVXaW5sYU9CZ3ZsQ3BpcnJZRUtYQXVIY1ZtU2Y0SQ?oc=5",
-   "source": "36kr.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzMVVkY1VtMThwNVpfRUpETV9nSjFMT2FXMkRzTmhuc3JqNWxVSlRGSnNxX0drS3FxbkZQQXFheTBNVUo2T05Dd1hzTUhTcnlVczl2bTFsTEY4MXM?oc=5",
+   "source": "36Kr",
    "time": "2026-12-29T11:23:00+00:00",
    "topic": "国债"
   },
@@ -1018,25 +1018,18 @@
    "topic": "国债"
   },
   {
-   "title": "大额存单新规明年3月施行，门槛20万降至10万",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aQ2VTY004eGJ4RGV1N3dBZ2tySFUxTUtxMG5hRkFCOHFreHhTdEY2RGtKa3pORkI5THlocmhXcUFLRm43MTB6VXJCN05FTFlOdkMxVjB3?oc=5",
-   "source": "QQ News",
-   "time": "2026-12-29T09:39:31+00:00",
-   "topic": "大额存单"
-  },
-  {
-   "title": "大额存单，密集上新",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jRG11T3JEbGVVdG93NVNkb2xLdnlYdDFSMUluWVEzYnJvQ0c0VzgwQXRKeWxHbGNFb09wZnAxNzNGNGxPUkExNm9nU0Q?oc=5",
-   "source": "凤凰网",
-   "time": "2026-12-29T09:04:02+00:00",
-   "topic": "大额存单"
-  },
-  {
    "title": "做好养老金融大文章 共建品质养老新生态 中国邮政储蓄银行举办第三届养老金融论坛",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIZWw1RHh6YnU2LVhZUWpLeGN0eHdXUy1YbGZ1Zks1aWVQOEhaMmh1SURuR2hNMEhGcFhpXzB2VllDRU1TVzlKZFA5clhtY1JzSjYyOFdEREtmeE1BLTd6SGVZUnc4ZEdXUHJXVm01eEw3RmxTb0l4ODJ6SE1vRVk?oc=5",
    "source": "人民日报",
    "time": "2026-12-29T06:39:40+00:00",
    "topic": "国债"
+  },
+  {
+   "title": "大额存单，密集上新",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95bEVhRmJVN19MRnJkS0p3NF8yYUpzdElFajF4R29XR1kzS1M5Z1FLLXAwQlRMNHNxb21Tb2RDNGRpeUhzZ0RoRDk4Zk0?oc=5",
+   "source": "凤凰网",
+   "time": "2026-12-29T06:33:14+00:00",
+   "topic": "大额存单"
   },
   {
    "title": "2027年存款新规来了：大额存单门槛降至10万元，利率会不会跟着下降？",
@@ -1051,13 +1044,6 @@
    "source": "QQ News",
    "time": "2026-12-29T05:58:04+00:00",
    "topic": "国债"
-  },
-  {
-   "title": "大额存单为何升温",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkpNVDRNZjFyVFIxVllyZ3JWNkRTUFFvZXFvb1RWR0JwSERDTTJnN1BidW5tUlRMcExUTV93STM5SlF0WG9tblhIb1JXcXBVdVRiY2FMY2NZWVNaaThUQXVFQzV6b2d1VTdQQjFBT3gzVmJNUFRsUWtQQWZ3c1IxS3lPUDVBNzJjcUU3eg?oc=5",
-   "source": "搜狐网",
-   "time": "2026-12-29T05:10:36+00:00",
-   "topic": "大额存单"
   },
   {
    "title": "2027 年利率：进一步降息的空间正在缩小。",
@@ -1109,10 +1095,24 @@
    "topic": "国债"
   },
   {
+   "title": "年末揽储不再高息，中小银行反向降息",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QTW5hcTVMZno0dXctejhQaTNRVGY2MW5ZSlI0OUdXbERMNm1WaU41dVY3TFdlY0JWakxmVGtTbGg4eElodWR1OFBKcDY?oc=5",
+   "source": "凤凰网",
+   "time": "2026-12-28T08:50:13+00:00",
+   "topic": "存款"
+  },
+  {
    "title": "中小银行揽储旺季反向降息",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ackNobVpnU2VuREhTdndLUHpNX1JfNFRsV1VkVVZ5LUNBeU16Mndma2Fwd016NXh4cXZzNGQ1LS11NnpDdXU2MlZNSzRmRlFYRlZxc2N1MEJ6Rm96WGc?oc=5",
-   "source": "中国电子银行网",
-   "time": "2026-12-28T09:53:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZGg1VnBMMnE2MnpBbTNubE1zSFVrNUY4blQ3MkNHa1hYUW1MLWYxRmlpRTFWSDlqeUJxVzlRNFhtbmlBYlhFejlKdzczSTRNRGk2TEpVTTZGMnYzVlVYOVl2TkhMZ3JjQ0RWTg?oc=5",
+   "source": "中国经济网",
+   "time": "2026-12-28T08:00:00+00:00",
+   "topic": "存款"
+  },
+  {
+   "title": "年底将进一步下调利率以支持企业。",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlNYeXdVQmx3ZThZc0NkZDJiTGRVUXZLTnBRUWlBbEU3NmJBY2V2X2tlSE9lNml4YTJXMHNQaWI1LXlYZC1va0NkUF90Z0RqNDlPV1pfTm55eTk1VWxROEtQeVB5Vnp0ZTMxRVhHTmdETzJwbmV1RnN3UU44MDdqU2huYW41TVU?oc=5",
+   "source": "Vietnam.vn",
+   "time": "2026-12-28T06:06:19+00:00",
    "topic": "存款"
   }
  ],
@@ -1171,30 +1171,31 @@
  "sources": [
   {
    "name": "中国银行 利率表",
-   "ok": true,
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>",
    "updated": "2027-01-01T15:57:35+08:00",
    "count": 20
   },
   {
    "name": "农业银行 利率表",
    "ok": true,
-   "updated": "2027-01-01T15:57:35+08:00"
+   "updated": "2027-01-02T01:12:15+08:00"
   },
   {
    "name": "中国银行 国债/大额存单公告",
    "ok": true,
-   "updated": "2027-01-01T15:57:35+08:00",
+   "updated": "2027-01-02T01:12:15+08:00",
    "count": 22
   },
   {
    "name": "外汇交易中心 LPR",
    "ok": true,
-   "updated": "2027-01-01T15:57:35+08:00"
+   "updated": "2027-01-02T01:12:15+08:00"
   },
   {
    "name": "Google News",
    "ok": true,
-   "updated": "2027-01-01T15:57:35+08:00"
+   "updated": "2027-01-02T01:12:15+08:00"
   }
  ]
 }
